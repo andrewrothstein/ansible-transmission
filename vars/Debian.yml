@@ -5,4 +5,3 @@ transmission_dep_pkgs:
   - libglib2.0-dev
   - libevent-dev
   - libminiupnpc-dev
-  - libappindicator-dev

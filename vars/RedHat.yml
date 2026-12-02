@@ -6,4 +6,4 @@ transmission_dep_pkgs:
   - glib2-devel
   - libevent-devel
   - miniupnpc-devel
-  - libappindicator-devel
+  - libdeflate-devel
