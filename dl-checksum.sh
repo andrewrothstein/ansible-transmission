@@ -23,6 +23,6 @@ dl_ver()
     printf "  '%s': sha256:%s\n" "$ver" "$sum"
 }
 
-for v in "${@:-4.1.4}"; do
+for v in "${@:-4.1.5}"; do
     dl_ver "$v"
 done
